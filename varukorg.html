@@ -49,6 +49,9 @@
 
 
             <section class="cart-products">
+                <div id="cart-items">
+
+                </div>
 
                 <p id="empty-cart">
                     Varukorgen är tom.
@@ -66,18 +69,78 @@
                 </div>
             </section>
 
-    
+<section class="checkout">
+        <h2>Dina uppgifter</h2>
 
+        <form id="checkout-form">
+            <div class="checkout-field">
+                    <label for="customer-name">Namn</label>
+                    <input
+                            type="text"
+                            id="customer-name"
+                            name="customer-name"
+                            autocomplete="name"
+                            required
+                        >
+            </div>
 
+            <div class="checkout-field">
+                        <label for="customer-email">E-post</label>
+                        <input
+                            type="email"
+                            id="customer-email"
+                            name="customer-email"
+                            autocomplete="email"
+                            required
+                        >
+            </div>
 
+            <div class="checkout-field">
+                        <label for="customer-address">Adress</label>
+                        <input
+                            type="text"
+                            id="customer-address"
+                            name="customer-address"
+                            autocomplete="street-address"
+                            required
+                        >
+            </div>
 
+            <div class="checkout-row">
 
+                        <div class="checkout-field">
+                            <label for="customer-postcode">Postnummer</label>
+                            <input
+                                type="text"
+                                id="customer-postcode"
+                                name="customer-postcode"
+                                autocomplete="postal-code"
+                                required
+                            >
+            </div>
 
+            <div class="checkout-field">
+                            <label for="customer-city">Ort</label>
+                            <input
+                                type="text"
+                                id="customer-city"
+                                name="customer-city"
+                                autocomplete="address-level2"
+                                required
+                            >
+            </div>
 
+            </div>
 
+            <button type="submit" class="checkout-button">
+                        Slutför beställning
+            </button>
 
+                </form>
 
+            </section>
 
+</section>
 
 </main>
 
