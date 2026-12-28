@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samlade Konstverk</title>
+    <link rel="icon" type="image/png" href="/images/Logotyp.png">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+<div class="logo">
+    <a href="index.html">
+        <img src="/images/Logotyp.svg" alt="Logotyp för Studio J">
+        <p>Studio J.</p>
+    </a>
+    <p>CURATED ARTSHOP</p>
+</div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Startsida</a></li>
+                <li><a href="konstverk.html">Konstverk</a></li>
+                <li><a href="om-oss.html">Om oss</a></li>
+                <li><a href="varukorg.html" aria-label="Varukorg">
+                <img src="/images/varukorgs.svg" alt=""></a></li>
+            </ul>
+        </nav>
+</header>
+
+<main>
+
+    <section class="artworks-page">
+        <nav class="breadcrumb" aria-label="Brödsmulenavigering">
+            <a href="index.html">Startsida</a> /
+            <span aria-current="page">Konstverk</span>
+        </nav>
+
+        <div class="artworks-introduction">
+            <h1>Konstverk</h1>
+            <p>En utvald samling originalverk med olika uttryck och känsla.</p>
+        </div>
+
+        <div class="artworks-toolbar">
+            <p>5 tillgängliga verk</p>
+
+            <div class="artworks-sort">
+                <label for="sort">Sortera efter:</label>
+                <select id="sort" name="sort">
+                    <option value="recommended">Rekommenderat</option>
+                    <option value="price-low">Lägsta pris</option>
+                    <option value="price-high">Högsta pris</option>
+                    <option value="name-asc">Namn - A-Ö</option>
+                    <option value="name-desc">Namn - Ö-A</option>
+                </select>
+            </div>
+        </div>
+
+        <section class="artworks-grid" aria-label="Alla konstverk">
+
+            <article class="artwork-card">
+                <a href="produkter/bianca-wallin.html">
+                    <img src="images/målningblomma.webp"
+                         alt="Sommarblomster av Bianca Wallin-Tolnai">
+                </a>
+                <p class="artwork-number">ARTWORK NO. 001</p>
+                <h2>Sommarblomster</h2>
+                <p class="artist-name">Bianca Wallin-Tolnai</p>
+                <p class="product-price">1700 kr</p>
+                <a class="artwork-link" href="produkter/bianca-wallin.html">Se konstverket →</a>
+            </article>
+
+            <article class="artwork-card">
+                <a href="produkter/i-ateljen.html">
+                    <img src="images/målning2.webp"
+                         alt="I ateljen av Madeleine Pyk">
+                </a>
+                <p class="artwork-number">ARTWORK NO. 002</p>
+                <h2>I ateljen</h2>
+                <p class="artist-name">Madeleine Pyk</p>
+                <p class="product-price">2000 kr</p>
+                <a class="artwork-link" href="produkter/i-ateljen.html">Se konstverket →</a>
+            </article>
+
+            <article class="artwork-card">
+                <a href="produkter/the-sound-of-night.html">
+                    <img src="images/målning3.webp"
+                         alt="The Sound of the Night av Richard Schmid">
+                </a>
+                <p class="artwork-number">ARTWORK NO. 003</p>
+                <h2>The Sound of the Night</h2>
+                <p class="artist-name">Richard Schmid</p>
+                <p class="product-price">[pris] kr</p>
+                <a class="artwork-link" href="produkter/the-sound-of-night.html">Se konstverket →</a>
+            </article>
+
+            <article class="artwork-card">
+                <a href="produkter/det-dukade-bordet.html">
+                    <img src="images/målning4.webp"
+                         alt="Det dukade bordet av Madeleine Pyk">
+                </a>
+                <p class="artwork-number">ARTWORK NO. 004</p>
+                <h2>Det dukade bordet</h2>
+                <p class="artist-name">Madeleine Pyk</p>
+                <p class="product-price">2000 kr</p>
+                <a class="artwork-link" href="produkter/det-dukade-bordet.html">Se konstverket →</a>
+            </article>
+
+            <article class="artwork-card">
+                <a href="produkter/confiance-de-loiseau.html">
+                    <img src="images/målning5.webp"
+                         alt="Confiance de l'oiseau av Corneille">
+                </a>
+                <p class="artwork-number">ARTWORK NO. 005</p>
+                <h2>Confiance de l'oiseau</h2>
+                <p class="artist-name">Corneille</p>
+                <p class="product-price">3500 kr</p>
+                <a class="artwork-link" href="produkter/confiance-de-loiseau.html">Se konstverket →</a>
+            </article>
+
+        </section>
+    </section>
+
+</main>
+
+   <footer>
+       <div class="footer-content">
+           <div class="footer-logo">
+               <h2>Studio J.</h2>
+               <small>CURATED ARTSHOP</small>
+           </div>
+
+           <div class="footer-links">
+               <h3>Utforska</h3>
+               <ul>
+                   <li><a href="index.html">Startsida</a></li>
+                   <li><a href="konstverk.html">Konstverk</a></li>
+                   <li><a href="om-oss.html">Om oss</a></li>
+               </ul>
+           </div>
+
+           <div class="footer-contact">
+               <h3>Kontakt</h3>
+               <p>
+                   E-mail:
+                   <a href="mailto:studio.j@gmail.com">studio.j@gmail.com</a>
+               </p>
+               <p>
+                   Telefon:
+                   <a href="tel:0727777777">072 - 777 77</a>
+               </p>
+           </div>
+
+           <div class="copyright">
+               <p>© 2026 Studio J.</p>
+           </div>
+
+       </div>
+   </footer>
+
+</body>
+</html>
+
