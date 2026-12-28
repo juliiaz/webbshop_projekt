@@ -1,0 +1,50 @@
+
+/* Grund */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFFAF6;
+    color: lab(6.42% 0.43 0.15);
+    font-family: 'Cormorant Garamond', georgia;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.artwork-number,
+.logo > p:last-child {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Länkar */
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* Formulär och knappar */
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
