@@ -48,3 +48,81 @@ select,
 textarea {
     font: inherit;
 }
+
+
+/* HEADER */
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 24px 12px;
+}
+
+/* Logotyp */
+
+.logo a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 42px;
+    height: auto;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.logo-text p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+}
+
+.logo-text span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 100;
+    letter-spacing: 1.2px;
+}
+
+/* Ikoner*/
+
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.header-icons img {
+    width: 23px;
+    height: 23px;
+}
+
+.menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    padding: 5px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    width: 24px;
+    height: 2px;
+    background-color: #333333;
+}
+
+/* Nav */
+
+.site-header nav {
+    display: none;
+}
