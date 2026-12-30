@@ -56,7 +56,7 @@ textarea {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 24px 24px 12px;
+    padding: 24px 24px 24px;
 }
 
 /* Logotyp */
@@ -272,4 +272,22 @@ textarea {
 .hero a span {
     display: inline-block;
     transform: translateY(3px);
+}
+
+/* Introduktions-sektion */
+
+.introduction {
+    text-align: center;
+    padding: 40px 24px 35px;
+    border-bottom: 1px solid #c1c0c0;
+    margin: 0 20px;
+}
+
+.introduction h2 {
+    font-size: 28px;
+    margin-bottom: 16px;
+}
+
+.introduction p {
+    font-size: 22px;
 }
