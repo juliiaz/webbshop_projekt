@@ -291,3 +291,62 @@ textarea {
 .introduction p {
     font-size: 22px;
 }
+
+/* Utvalda konstverk */
+
+.featured-artworks {
+    padding: 40px 24px;
+    text-align: center;
+}
+
+.featured-artworks > h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.artwork-list {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.artwork img {
+    width: 100%;
+    height: auto;
+}
+
+.artwork h2 {
+    margin-top: 15px;
+    font-size: 24px;
+}
+
+.artwork p {
+    margin-top: 2px;
+    font-size: 19px;
+}
+
+.artwork-cutout h2 {
+    margin-top: 5px;
+}
+
+.view-all {
+    display: inline-block;
+    font-size: 23px;
+    font-weight: 500;
+    background-color: #E2D7D6;
+    border-radius: 8px;
+    padding: 10px 24px;
+    margin-top: 50px;
+    margin-bottom: 24px;
+    transition: color 0.2s ease;
+}
+
+.view-all:hover {
+    color: #3C000A;
+    text-decoration: underline;
+}
+
+.view-all span {
+    display: inline-block;
+    transform: translateY(3px);
+}
