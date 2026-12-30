@@ -130,9 +130,7 @@ textarea {
 
 /* Nav */
 
-.site-header nav {
-    display: none;
-}
+
 
 /* FOOTER */
 
@@ -235,6 +233,9 @@ textarea {
 }
 
 /* STARTSIDA */
+.site-header nav {
+    display: none;
+}
 
 /* HERO */
 
@@ -354,4 +355,31 @@ textarea {
 .view-all span {
     display: inline-block;
     transform: translateY(3px);
+}
+
+/* Hamburgermeny */
+
+.mobile-menu {
+    display: none;
+    background-color: #3C000A;
+    padding: 20px 12px;
+}
+
+.mobile-menu ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    background-color: #FFFAF6;
+    border-radius: 12px;
+    padding: 30px 20px;
+}
+
+.mobile-menu a {
+    font-size: 24px;
+}
+
+.mobile-menu a:hover {
+    text-decoration: underline;
 }
