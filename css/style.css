@@ -228,3 +228,48 @@ textarea {
     border-top: 1px solid #cccccc;
     font-size: 16px;
 }
+
+/* STARTSIDA */
+
+/* HERO */
+
+.hero {
+    background-color: #3C000A;
+    padding: 24px 12px;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #FFFAF6;
+    border-radius: 12px;
+    padding: 30px 20px;
+}
+
+.hero h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.hero a {
+    font-size: 22px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.hero a:hover {
+    color: #3C000A;
+    text-decoration: underline;
+}
+
+.hero a span {
+    display: inline-block;
+    transform: translateY(3px);
+}
